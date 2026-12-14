@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://duoaoqiu3.github.io/resoubangmei/sitemap.xml
